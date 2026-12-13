@@ -1,6 +1,7 @@
 # Compiled class file
 *.class
-
+.classpath
+.project
 # Log file
 *.log
 
@@ -25,3 +26,4 @@ replay_pid*
 
 .idea
 /SupratikDeyCodingPractise.iml
+/bin/
